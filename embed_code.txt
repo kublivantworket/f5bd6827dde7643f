@@ -1,0 +1,13 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/f5bd6827dde7643f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/f5bd6827dde7643f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/tpwWjcKg/Toonworld4all-Dragon-Ball-Super-Ep-91-BD-720p-x265-10bit-Multi-Audio-ESubs-thumbnail.jpg
+
+Subtitles:
+  - eng (Songs & Signs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/140954312215b075_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/62a2a5068cb55080_eng_1.ass
+  - eng (Crunchyroll Subs (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/66efcb3fb431516b_eng_2.ass
